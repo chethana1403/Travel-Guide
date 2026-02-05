@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Guide</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>🌍 Travel Guide</h1>
+      <p>Your best travel partner for exploring new places!</p>
+    </header>
+
+    <nav>
+      <a href="#destinations">Destinations</a> |
+      <a href="#gallery">Gallery</a> | <a href="#locations">Locations</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="destinations">
+        <h2>🏝 Popular Destinations</h2>
+
+        <article>
+          <h3>1. Goa</h3>
+          <p>Goa is famous for beaches, nightlife, and Portuguese culture.</p>
+        </article>
+
+        <article>
+          <h3>2. Mysore</h3>
+          <p>Mysore is well known for Mysore Palace and rich heritage.</p>
+        </article>
+
+        <article>
+          <h3>3. Ooty</h3>
+          <p>
+            Ooty is a beautiful hill station with cool climate and greenery.
+          </p>
+        </article>
+      </section>
+
+      <section id="gallery">
+        <h2>📸 Travel Gallery</h2>
+
+        <img src="./Assert/Goa beach.jpg" alt="Goa Beach" />
+        <img src="./Assert/Mysore_palace.jpg" alt="Mysore Palace" />
+        <img src="./Assert/Ooty hills.jpg" alt="Ooty hills" />
+      </section>
+
+      <section id="locations">
+        <h2>🗺 Locations in Google Maps</h2>
+
+        <article>
+          <h3>📍 Goa Location</h3>
+          <iframe
+            src="https://www.google.com/maps?q=Goa&output=embed"
+            width="600"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </article>
+
+        <article>
+          <h3>📍 Mysore Location</h3>
+          <iframe
+            src="https://www.google.com/maps?q=Mysore,Karnataka&output=embed"
+            width="600"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </article>
+
+        <article>
+          <h3>📍 Ooty Location</h3>
+          <iframe
+            src="https://www.google.com/maps?q=Ooty,Tamil%20Nadu&output=embed"
+            width="600"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+          >
+          </iframe>
+        </article>
+      </section>
+
+      <section id="contact">
+        <h2>📩 Travel Registration Form</h2>
+
+        <form>
+          <fieldset>
+            <legend>Personal Details</legend>
+
+            <table>
+              <tr>
+                <td><label for="fname">First Name</label></td>
+                <td>
+                  <input
+                    type="text"
+                    name="fname"
+                    id="fname"
+                    placeholder="EX: CHETHANA"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="lname">Last Name</label></td>
+                <td>
+                  <input
+                    type="text"
+                    name="lname"
+                    id="lname"
+                    placeholder="EX: B"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="mobile">Mobile Number</label></td>
+                <td>
+                  <input
+                    type="tel"
+                    name="mobile"
+                    id="mobile"
+                    placeholder="EX: 8072629199"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="email">Email</label></td>
+                <td>
+                  <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="EX: chethu@gmail.com"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="age">Age</label></td>
+                <td>
+                  <input
+                    type="number"
+                    name="age"
+                    id="age"
+                    min="18"
+                    max="60"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label>Gender</label></td>
+                <td>
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="male"
+                    value="Male"
+                    required
+                  />
+                  <label for="male">Male</label>
+
+                  <input
+                    type="radio"
+                    name="gender"
+                    id="female"
+                    value="Female"
+                  />
+                  <label for="female">Female</label>
+
+                  <input type="radio" name="gender" id="other" value="Other" />
+                  <label for="other">Other</label>
+                </td>
+              </tr>
+            </table>
+          </fieldset>
+
+          <br />
+
+          <fieldset>
+            <legend>Travel Details</legend>
+
+            <table>
+              <tr>
+                <td><label for="place">Select Destination</label></td>
+                <td>
+                  <select name="place" id="place" required>
+                    <option value="">--Select--</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Mysore">Mysore</option>
+                    <option value="Ooty">Ooty</option>
+                  </select>
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="date">Travel Date</label></td>
+                <td>
+                  <input type="date" name="date" id="date" required />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="members">No. of Members</label></td>
+                <td>
+                  <input
+                    type="number"
+                    name="members"
+                    id="members"
+                    min="1"
+                    max="10"
+                    required
+                  />
+                </td>
+              </tr>
+
+              <tr>
+                <td><label for="comments">Comments</label></td>
+                <td>
+                  <textarea
+                    name="comments"
+                    id="comments"
+                    rows="5"
+                    cols="30"
+                    placeholder="Enter your travel plans..."
+                  ></textarea>
+                </td>
+              </tr>
+            </table>
+          </fieldset>
+
+          <br />
+
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Reset" />
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
